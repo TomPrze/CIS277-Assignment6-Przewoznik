@@ -14,8 +14,8 @@ My initial plan is:
 - **Entry Count:** Increase the count when a new key is added and decrease it when a key is successfully deleted. Updating an existing key or deleting a missing key does not change the count.
 
 ## Predictions:
-Bucket	      Contents
 ```
+Bucket	Contents
 0	      Empty
 1	      Empty
 2	      Empty
