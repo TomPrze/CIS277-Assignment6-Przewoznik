@@ -85,6 +85,20 @@ python validate.py
 ```
 
 ## Tests and Results
+### Student Tests
+
+All six student tests passed.
+
+| Test | Description | Result |
+|---|---|---|
+| 1 | Verify that a new dictionary is empty. | Passed |
+| 2 | Check lookup and deletion of a missing key. | Passed |
+| 3 | Insert colliding keys and delete one while preserving the others. | Passed |
+| 4 | Verify that key `0` is valid. | Passed |
+| 5 | Verify that an empty string is a valid value. | Passed |
+| 6 | Test collision handling with a custom bucket count of four. | Passed |
+
+Overall Student Test Result: 6/6 tests passed.
 
 ## Analysis Questions
 ### 1. 
