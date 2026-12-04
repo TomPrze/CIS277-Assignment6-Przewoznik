@@ -15,7 +15,7 @@ My initial plan is:
 
 ## Predictions:
 ```
-Bucket	Contents
+Bucket	   Contents
 0	      Empty
 1	      Empty
 2	      Empty
