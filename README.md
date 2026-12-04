@@ -16,6 +16,12 @@ My initial plan is:
 ## Predictions:
 Initial Buckets
 ```
+Library:      10 % 7 = 3
+Tutoring:     17 % 7 = 3
+Cafeteria:    11 % 7 = 4
+Computer Lab: 24 % 7 = 3
+
+
 Bucket	      Contents
 0	      Empty
 1	      Empty
