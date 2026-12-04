@@ -14,6 +14,7 @@ My initial plan is:
 - **Entry Count:** Increase the count when a new key is added and decrease it when a key is successfully deleted. Updating an existing key or deleting a missing key does not change the count.
 
 ## Predictions:
+Initial Buckets
 ```
 Bucket	      Contents
 0	      Empty
@@ -24,6 +25,29 @@ Bucket	      Contents
 5	      Empty
 6	      Empty
 ```
+After update to key 17
+```
+Bucket	      Contents
+0	      Empty
+1	      Empty
+2	      Empty
+3	      (10, Library), (17, Math Center), (24, Computer Lab)
+4	      (11, Cafeteria)
+5	      Empty
+6	      Empty
+```
+After deleting key 17
+```
+Bucket	      Contents
+0	      Empty
+1	      Empty
+2	      Empty
+3	      (10, Library), (24, Computer Lab)
+4	      (11, Cafeteria)
+5	      Empty
+6	      Empty
+```
+
 
 ## How to Compile
 A C++23-compatible compiler is required.
