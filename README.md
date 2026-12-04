@@ -88,12 +88,38 @@ python validate.py
 
 ## Analysis Questions
 ### 1. 
+10, 17, and 24 collide. Their hash calculations can be found earlier in the Predicitons section of this README.md. A collision happens when two different keys map to the same bucket, so both entries are stored in the same vector. Inserting the same key again is different because the existing value is updated rather than adding an additional entry.
 
 ### 2.
+When deleting key 17, the erase() function searches the bucket containing that key. Once it finds the matching entry, buckets_[index].erase(it) removes only that entry from the bucket's vector. The other entries, keys 10 and 24, remain in the vector. The entry count is then decreased by one.
 
 ### 3.
+Key 10: 10 % 7 = 3, placed in slot 3.
+
+Key 17: 17 % 7 = 3, slot 3 is occupied, so it is placed in slot 4.
+
+Key 11: 11 % 7 = 4, slot 4 is occupied, so it is placed in slot 5.
+
+Key 24: 24 % 7 = 3, slots 3, 4, and 5 are occupied, so it is placed in slot 6.
+
+After deleting key 17, slot 4 is marked as a tombstone rather than empty.
+
+When looking up key 24, the search checks slots 3, 4, 5, and 6. It continues past the tombstone because the key may have been placed farther down the probing sequence. It finds key 24 in slot 6.
 
 ### 4.
+The load factor:
+```
+alpha = 4 / 7 = 0.57
+```
+put(), find(), and erase() expected time complexity: O(1). 
+
+In the worst case, if all keys map to the same bucket, these operations take O(n) because the bucket may need to be searched through all its entries.
+
+Since this implementation has a fixed number of buckets and does not resize, the load factor increases as more entries are added. This can cause operations to become slower as buckets contain more entries.
+
+The size() and bucketCount() operations both take O(1) time because they return stored values directly.
+
+The table requires O(n + m) space, where n is the number of entries and m is the number of buckets.
 
 ## AI Use
 
