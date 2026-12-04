@@ -2,7 +2,6 @@
 
 RoomDictionary::RoomDictionary(std::size_t bucketCount) : buckets_(bucketCount)
 {
-	
 }
 
 std::size_t RoomDictionary::indexFor(unsigned key) const
