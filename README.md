@@ -2,7 +2,16 @@
 Tomasz Przewoznik
 
 ## Design
+This program will use a hash table to store room IDs and their location names. It will use 7 buckets by default and separate chaining to handle collisions.
 
+My initial plan is:
+- **Bucket Selection:** Use key % bucketCount() to determine which bucket an entry belongs in.
+- **Collisions:** If different keys map to the same bucket, store both entries in that bucket's vector.
+- **Repeated Keys:** If a key already exists, replace its value instead of adding another entry.
+- **Finding Entries:** Search the bucket for the given key. Return its value if found, or `std::nullopt` if it is missing.
+- **Updating Entries:** Replace the value of an existing key without changing the total entry count.
+- **Deleting Entries:** Remove only the matching key-value pair, leaving other entries in the bucket untouched.
+- **Entry Count:** Increase the count when a new key is added and decrease it when a key is successfully deleted. Updating an existing key or deleting a missing key does not change the count.
 
 ## Predictions:
 
