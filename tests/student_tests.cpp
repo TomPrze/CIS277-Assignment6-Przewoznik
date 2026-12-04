@@ -6,7 +6,7 @@
 
 int main()
 {
-    // Test 1: Verify that a new dictionary is empty.
+    // Test 1: Verify that a new dictionary is empty
     RoomDictionary rooms;
 
     assert(rooms.size() == 0);
@@ -14,15 +14,14 @@ int main()
 
     std::cout << "Test 1 passed: Empty dictionary.\n";
 
-    // Test 2: Verify that finding and deleting a missing key fail.
+    // Test 2: Verify that finding and deleting a missing key fail
     assert(!rooms.find(42).has_value());
     assert(!rooms.erase(42));
     assert(rooms.size() == 0);
 
     std::cout << "Test 2 passed: Missing lookup and deletion.\n";
 
-    // Test 3: Verify that deleting an entry preserves other entries
-    // in the same bucket.
+    // Test 3: Verify that deleting an entry preserves other entries in the same bucket
     RoomDictionary collisions(3);
 
     assert(collisions.put(2, "Library"));
@@ -40,7 +39,7 @@ int main()
 
     std::cout << "Test 3 passed: Collision handling and deletion.\n";
 
-    // Test 4: Verify that key 0 is valid.
+    // Test 4: Verify that key 0 is valid
     RoomDictionary zeroKey;
 
     assert(zeroKey.put(0, "Main Office"));
@@ -49,7 +48,7 @@ int main()
 
     std::cout << "Test 4 passed: Key 0.\n";
 
-    // Test 5: Verify that an empty string is a valid value.
+    // Test 5: Verify that an empty string is a valid value
     RoomDictionary emptyValue;
 
     assert(emptyValue.put(10, ""));
@@ -59,9 +58,7 @@ int main()
 
     std::cout << "Test 5 passed: Empty-string value.\n";
 
-    // Test 6: Changed-input case.
-    // With four buckets, keys 1 and 5 map to the same bucket.
-    // Both should be stored and retrievable independently.
+    // Test 6: Changed-input case
     RoomDictionary changedInput(4);
 
     assert(changedInput.put(1, "Science Building"));
