@@ -136,4 +136,4 @@ The size() and bucketCount() operations both take O(1) time because they return 
 The table requires O(n + m) space, where n is the number of entries and m is the number of buckets.
 
 ## AI Use
-ChatGPT was used to help create the main and test code, for help answering the analysis questions, and for error fixing. It was also used to figure out what loop to use for the erase() function.
+ChatGPT was used to help create the main and test code, for help answering the analysis questions, and for error fixing. It was also used to figure out what loop to use for the erase() function in addition to formatting the test results.
